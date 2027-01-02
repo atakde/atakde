@@ -15,11 +15,11 @@
 <!--MEDIUM-ARTICLES-START-->
 <h3 align="left">Latest Articles</h3>
 
-1. [Qdrant for Beginners: Vector Databases Made Simple](https://blog.stackademic.com/qdrant-for-beginners-vector-databases-made-simple-4144170092dc)
-2. [PHP 8.5: A Major Update Bringing Modern Features](https://blog.stackademic.com/php-8-5-a-major-update-bringing-modern-features-d07625f47a5b)
-3. [TOON Notation for Smarter LLM Prompts in PHP](https://blog.stackademic.com/toon-notation-for-smarter-llm-prompts-in-php-112069cae0c3)
-4. [Template Method in PHP](https://levelup.gitconnected.com/template-method-in-php-3ba8d46d3b86)
-5. [PHP’s Named Arguments: Making Code Cleaner or Complicating It](https://blog.stackademic.com/discover-how-phps-named-arguments-feature-can-improve-code-readability-and-flexibility-or-07dcf689c161)
+1. [Google Search Console MCP: Build for the Data, Not the Endpoint](https://blog.stackademic.com/google-search-console-mcp-build-for-the-data-not-the-endpoint-a6a9bc3aa05d)
+2. [Qdrant for Beginners: Vector Databases Made Simple](https://blog.stackademic.com/qdrant-for-beginners-vector-databases-made-simple-4144170092dc)
+3. [PHP 8.5: A Major Update Bringing Modern Features](https://blog.stackademic.com/php-8-5-a-major-update-bringing-modern-features-d07625f47a5b)
+4. [TOON Notation for Smarter LLM Prompts in PHP](https://blog.stackademic.com/toon-notation-for-smarter-llm-prompts-in-php-112069cae0c3)
+5. [Template Method in PHP](https://levelup.gitconnected.com/template-method-in-php-3ba8d46d3b86)
 
-_Last updated: 02/01/2027, 04:59:26_
+_Last updated: 02/01/2027, 17:55:23_
 <!--MEDIUM-ARTICLES-END-->
